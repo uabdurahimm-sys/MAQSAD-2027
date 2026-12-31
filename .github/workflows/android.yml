@@ -29,7 +29,7 @@ jobs:
       - name: Extract project
         run: |
           mkdir android-src
-          unzip -q "$(find . -maxdepth 1 -name '*.zip' | head -n 1)" -d android-src
+          unzip -q "MAQSAD_2027_AndroidStudio_Loyiha_ICON.zip" -d android-src 
 
       - name: Build APK
         working-directory: android-src
